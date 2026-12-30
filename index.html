@@ -26,10 +26,25 @@
 .hero-copy,.service,.section-desc,.drive-study h2{word-break:keep-all}.tp-picks{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:24px;margin:36px 0}.tp-picks .drive-study{margin:0}.tp-picks img{display:block;width:100%;height:auto;aspect-ratio:16/9;object-fit:cover}.tp-picks h2{font-size:clamp(22px,2.45vw,38px);line-height:1.3;letter-spacing:-.045em}.tp-picks a:hover,.service:hover h3{color:var(--accent)}.tp-picks p{line-height:1.6}.works.shell{padding-inline:clamp(22px,4.8vw,82px)}.service:focus-visible,.tp-picks a:focus-visible{outline:2px solid var(--accent);outline-offset:-2px}
 @media(max-width:760px){.tp-picks{grid-template-columns:1fr}.service:hover{padding-left:0}.service h3{font-size:clamp(19px,5.4vw,27px)}}
 @media(max-width:380px){.hero h1{font-size:15vw}.hero-actions{gap:14px}.hero-actions .pill{padding:0 16px}}
+</style><style>
+.tp-film-open{display:inline-flex;align-items:center;justify-content:center;gap:9px;color:#f5f2fc;font:inherit;font-size:14px;font-weight:750;line-height:1;white-space:nowrap;border:1px solid #b8a5ff80;background:#171124a8;border-radius:100px;cursor:pointer;min-height:54px;padding:0 22px;transition:background .2s,border-color .2s}
+.tp-film-open svg{flex:none;color:#cfbfff}
+.tp-film-open:hover,.tp-film-open:focus-visible{background:#342657;border-color:#cfc0ff}
+.tags .tp-film-open{font-size:13px;min-height:38px;padding:9px 15px}
+.hero-actions{flex-wrap:wrap}
+#tp-film{margin:auto;width:min(94vw,calc((100svh - 84px)*.5625));max-width:100vw;max-height:100svh;padding:0;border:none;background:transparent;color:#fff;overflow:visible}
+#tp-film::backdrop{background:rgba(4,3,9,.95)}
+#tp-film .tp-film-bar{height:48px;display:flex;align-items:center;justify-content:space-between;gap:10px;font-size:11px;font-weight:750;letter-spacing:.14em;color:#d5c8ff}
+#tp-film .tp-film-close{display:grid;place-items:center;width:42px;height:42px;border:0;padding:0;margin-right:-6px;background:transparent;color:white;cursor:pointer}
+#tp-film video{display:block;aspect-ratio:9/16;width:100%;height:auto;object-fit:contain;background:#07040d;border-radius:4px}
+#tp-film a{color:inherit}
+html:has(#tp-film[open]){overflow:hidden}
+@media(max-width:600px){.hero-actions{column-gap:12px;row-gap:16px}.hero-actions .pill,.hero-actions .tp-film-open{font-size:13px;min-height:46px;padding:0 15px}.hero-actions .text-link{font-size:12px}.tags .tp-film-open{font-size:12px;min-height:36px}}
+@media(max-height:420px){#tp-film{width:calc((100svh - 12px)*.5625)}#tp-film .tp-film-bar{position:absolute;left:100%;top:0}#tp-film .tp-film-bar span{display:none}}
 </style></head>
 <body>
 <header class="topbar shell"><a class="logo" href="#top" aria-label="Total Performance 홈"><img class="brand-logo" src="https://vanta-ai-content-studio.tkim1031.chatgpt.site/assets/tp-wordmark.png" alt="TOTAL PERFORMANCE"></a><button class="menu" aria-label="메뉴 열기" aria-expanded="false">☰</button><nav aria-label="주 메뉴"><a href="#about">ABOUT</a><a href="#services">SERVICES</a><a href="/work/">WORK</a><a class="nav-cta" href="#contact">LET'S TALK</a></nav></header>
-<main id="top"><section class="hero"><video class="hero-art" autoplay muted loop playsinline preload="metadata" poster="https://vanta-ai-content-studio.tkim1031.chatgpt.site/assets/chrome-sculpture.png" aria-label="크롬과 보랏빛 유리 무한대 조형물이 직접 구부러지고 꼬이며 순환하는 영상"><source src="https://vanta-ai-content-studio.tkim1031.chatgpt.site/assets/hero-loop.mp4?v=chrome-morph" type="video/mp4"></video><div class="shell hero-inner"><div class="eyebrow">TOTAL PERFORMANCE · FILM &amp; DESIGN</div><h1>BEYOND<br><span class="outline">THE FRAME.</span><span class="ko">상상을 장면으로.</span></h1><p class="hero-copy">공공기관의 정책과 기업의 이야기를 홍보영상, 행사 콘텐츠, 3D 체험으로 만듭니다.</p><div class="hero-actions"><a class="pill" href="/work/">작업 보기</a><a class="text-link" href="#contact">프로젝트 문의</a></div><div class="hero-bottom"><span class="scroll-line">SCROLL TO EXPLORE</span><span>TOTAL PERFORMANCE FOR YOUR BRAND'S SUCCESS</span></div></div></section>
+<main id="top"><section class="hero"><video class="hero-art" autoplay muted loop playsinline preload="metadata" poster="https://vanta-ai-content-studio.tkim1031.chatgpt.site/assets/chrome-sculpture.png" aria-label="크롬과 보랏빛 유리 무한대 조형물이 직접 구부러지고 꼬이며 순환하는 영상"><source src="https://vanta-ai-content-studio.tkim1031.chatgpt.site/assets/hero-loop.mp4?v=chrome-morph" type="video/mp4"></video><div class="shell hero-inner"><div class="eyebrow">TOTAL PERFORMANCE · FILM &amp; DESIGN</div><h1>BEYOND<br><span class="outline">THE FRAME.</span><span class="ko">상상을 장면으로.</span></h1><p class="hero-copy">공공기관의 정책과 기업의 이야기를 홍보영상, 행사 콘텐츠, 3D 체험으로 만듭니다.</p><div class="hero-actions"><a class="pill" href="/work/">작업 보기</a><button type="button" class="tp-film-open" aria-haspopup="dialog" aria-controls="tp-film"><svg width="11" height="13" viewBox="0 0 11 13" fill="currentColor" aria-hidden="true"><path d="M1 1v11l9-5.5z"/></svg>브랜드 필름</button><a class="text-link" href="#contact">프로젝트 문의</a></div><div class="hero-bottom"><span class="scroll-line">SCROLL TO EXPLORE</span><span>TOTAL PERFORMANCE FOR YOUR BRAND'S SUCCESS</span></div></div></section>
 <div class="ticker" aria-hidden="true"><div class="ticker-inner"><span>AI FILM</span><span>BRAND DESIGN</span><span>SHORT FORM</span><span>CREATIVE DIRECTION</span><span>AI FILM</span><span>BRAND DESIGN</span><span>SHORT FORM</span><span>CREATIVE DIRECTION</span></div></div>
 <section class="section statement shell reveal" id="about"><div class="kicker">01 / TOTAL PERFORMANCE</div><div class="section-top"><h2 class="section-title">기획부터 상영까지<br><span class="gradient-word">함께 만듭니다.</span></h2><p class="section-desc">토탈퍼포먼스는 영상과 디자인을 만드는 스튜디오입니다. 현장 인터뷰와 사업 자료에서 이야기를 찾고, 행사장 대형 화면부터 모바일 숏폼까지 상영 환경에 맞춰 제작합니다.</p></div></section>
 <section class="section services" id="services"><div class="shell"><div class="kicker reveal">02 / WHAT WE DO</div><div class="section-top reveal"><h2 class="section-title">IDEA TO<br>IMPACT.</h2><p class="section-desc">분야를 선택하면 관련 작업을 볼 수 있습니다.</p></div><div class="service-list"><a class="service reveal" href="/work/#event"><span class="num">01</span><h3>행사 영상</h3><p>행사 오프닝과 비전 영상을 기획하고, 무대 화면에 맞춰 모션그래픽을 제작합니다.</p><span class="plus" aria-hidden="true">↗</span></a>
@@ -43,5 +58,24 @@
 <section class="contact" id="contact"><div class="kicker reveal">04 / START A PROJECT</div><h2 class="reveal">LET'S MAKE<br>IT REAL.</h2><p class="reveal">머릿속에 있는 장면을 들려주세요.<br>함께 구체적인 영상으로 만들어보겠습니다.</p><a class="pill reveal" href="tel:+821099033031">010-9903-3031 · 전화 문의</a><div class="meta">프로젝트 상담 및 제작 문의</div></section></main>
 <footer class="footer shell"><img class="footer-logo" src="https://vanta-ai-content-studio.tkim1031.chatgpt.site/assets/tp-wordmark.png" alt="TOTAL PERFORMANCE"><span>주식회사 토탈퍼포먼스 · 대표 김상철</span><a href="tel:+821099033031">010-9903-3031</a><span>© 2026 Total Performance</span></footer>
 <script>if(window.matchMedia('(prefers-reduced-motion: reduce)').matches){const v=document.querySelector('.hero-art');v.pause();v.removeAttribute('autoplay')}const menu=document.querySelector('.menu'),nav=document.querySelector('nav');menu.addEventListener('click',()=>{let open=nav.classList.toggle('open');menu.setAttribute('aria-expanded',String(open));menu.setAttribute('aria-label',open?'메뉴 닫기':'메뉴 열기')});nav.querySelectorAll('a').forEach(a=>a.addEventListener('click',()=>{nav.classList.remove('open');menu.setAttribute('aria-expanded','false')}));const obs=new IntersectionObserver(entries=>entries.forEach(e=>{if(e.isIntersecting){e.target.classList.add('visible');obs.unobserve(e.target)}}),{threshold:.08});document.querySelectorAll('.reveal').forEach(el=>obs.observe(el));</script>
-</body>
+<dialog id="tp-film" aria-label="토탈퍼포먼스 브랜드 필름"><div class="tp-film-bar"><span>REFLECTION &nbsp; / &nbsp; 00:20</span><button type="button" class="tp-film-close" aria-label="영상 닫기" autofocus><svg aria-hidden="true" width="22" height="22" viewBox="0 0 22 22" stroke="currentColor" stroke-width="1.6"><path d="M4 4l14 14M18 4L4 18"/></svg></button></div><video width="720" height="1280" controls playsinline preload="none" poster="/reels/tp-reflection.jpg" aria-label="토탈퍼포먼스 브랜드 필름 REFLECTION"><source src="/reels/tp-reflection.mp4" type="video/mp4"><a href="/reels/tp-reflection.mp4">영상 열기</a></video></dialog>
+<script>
+(()=>{
+ const dlg=document.querySelector('#tp-film'),play=dlg.querySelector('video'),open=document.querySelector('.tp-film-open'),bg=document.querySelector('.hero-art');
+ let restart=false;
+ function launch(auto){
+   if(dlg.open)return;
+   restart=!!bg&&!bg.paused;
+   document.querySelectorAll('video').forEach(el=>{if(el!==play&&!el.paused)el.pause()});
+   dlg.showModal();
+   if(auto){play.muted=false;play.play().catch(()=>{})}
+ }
+ open.addEventListener('click',()=>launch(true));
+ dlg.querySelector('button').addEventListener('click',()=>dlg.close());
+ dlg.addEventListener('click',e=>{if(e.target===dlg)dlg.close()});
+ dlg.addEventListener('close',()=>{play.pause();play.currentTime=0;if(restart)bg.play().catch(()=>{});if(location.hash==='#brand-film')history.replaceState(null,'',location.pathname+location.search)});
+ const deep=()=>{if(location.hash==='#brand-film')launch(false)};
+ window.addEventListener('hashchange',deep);deep();
+})();
+</script></body>
 </html>
